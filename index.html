@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Urban Plate — delicious food, fresh ingredients and memorable dining experiences.">
+    <title>The Urban Plate | Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">The Urban Plate<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#reservation" class="nav-button">Book a Table</a>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO THE URBAN PLATE</p>
+                <h1>Good Food.<br>Great Moments.</h1>
+                <p class="description">
+                    Experience delicious flavours, freshly prepared dishes
+                    and unforgettable dining moments.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="hero-button">Explore Our Menu</a>
+                    <a href="#reservation" class="hero-link">Book Your Table <span>→</span></a>
+                </div>
+            </div>
+            <div class="hero-scroll">SCROLL TO DISCOVER <span>↓</span></div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+                     alt="Elegant restaurant dining experience">
+                <div class="about-image-label">
+                    <span>THE ART OF</span>
+                    <strong>GOOD DINING</strong>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <p class="section-label">OUR STORY</p>
+                <h2>Where Every Meal Feels Special</h2>
+                <p>
+                    Welcome to The Urban Plate, where great food and
+                    memorable experiences come together.
+                </p>
+                <p>
+                    We believe that every meal should be an experience.
+                    From carefully selected ingredients to thoughtfully
+                    prepared dishes, every detail matters.
+                </p>
+                <a href="#menu" class="text-link">Discover Our Menu <span>→</span></a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="section-heading">
+                <p class="section-label">OUR SPECIALITIES</p>
+                <h2>Discover Our Menu</h2>
+                <p>Explore delicious dishes prepared with care.</p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-button active" data-filter="all">All</button>
+                <button class="filter-button" data-filter="main">Main Course</button>
+                <button class="filter-button" data-filter="starter">Starters</button>
+                <button class="filter-button" data-filter="dessert">Desserts</button>
+            </div>
+
+            <div class="menu-container">
+
+                <article class="food-card" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
+                         alt="Classic Italian Pizza" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Classic Italian Pizza</h3>
+                            <span class="price">₹299</span>
+                        </div>
+                        <p>Fresh ingredients, rich tomato sauce and melted cheese.</p>
+                        <span class="food-category">MAIN COURSE</span>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                         alt="Urban Special Burger" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Urban Special Burger</h3>
+                            <span class="price">₹199</span>
+                        </div>
+                        <p>A juicy burger served with fresh vegetables and a delicious sauce.</p>
+                        <span class="food-category">MAIN COURSE</span>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="main">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=700"
+                         alt="Chef's Special Platter" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Chef's Special Platter</h3>
+                            <span class="price">₹349</span>
+                        </div>
+                        <p>A delicious combination of carefully prepared dishes and fresh flavours.</p>
+                        <span class="food-category">MAIN COURSE</span>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="starter">
+                    <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?w=700"
+                         alt="Crispy French Fries" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Crispy French Fries</h3>
+                            <span class="price">₹129</span>
+                        </div>
+                        <p>Golden, crispy fries served with our signature dip.</p>
+                        <span class="food-category">STARTER</span>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="starter">
+                    <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=700"
+                         alt="Crispy Chicken Bites" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Crispy Bites</h3>
+                            <span class="price">₹179</span>
+                        </div>
+                        <p>A crunchy and flavourful snack, perfect for sharing.</p>
+                        <span class="food-category">STARTER</span>
+                    </div>
+                </article>
+
+                <article class="food-card" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700"
+                         alt="Chocolate Ice Cream Dessert" loading="lazy">
+                    <div class="food-info">
+                        <div class="food-title">
+                            <h3>Chocolate Delight</h3>
+                            <span class="price">₹149</span>
+                        </div>
+                        <p>A rich and creamy chocolate dessert for a sweet finish.</p>
+                        <span class="food-category">DESSERT</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section section-padding" id="gallery">
+            <div class="section-heading">
+                <p class="section-label">A GLIMPSE INSIDE</p>
+                <h2>Our Gallery</h2>
+                <p>Good food, beautiful spaces and memorable moments.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <button class="gallery-item gallery-large"
+                        data-image="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200"
+                        aria-label="View restaurant interior">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+                         alt="Restaurant interior" loading="lazy">
+                    <span>Restaurant Ambience</span>
+                </button>
+
+                <button class="gallery-item"
+                        data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=1200"
+                        aria-label="View fresh food">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                         alt="Freshly prepared food" loading="lazy">
+                    <span>Fresh Flavours</span>
+                </button>
+
+                <button class="gallery-item"
+                        data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200"
+                        aria-label="View fine dining">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700"
+                         alt="Fine dining table setting" loading="lazy">
+                    <span>Fine Dining</span>
+                </button>
+
+                <button class="gallery-item"
+                        data-image="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1200"
+                        aria-label="View restaurant dining">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700"
+                         alt="Restaurant dining area" loading="lazy">
+                    <span>Beautiful Moments</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservation-section section-padding" id="reservation">
+
+            <div class="reservation-heading">
+                <p class="section-label">RESERVE YOUR EXPERIENCE</p>
+                <h2>Make a Reservation</h2>
+                <p>
+                    Join us for a memorable dining experience.
+                    Reserve your table today.
+                </p>
+            </div>
+
+            <div class="reservation-card">
+
+                <div class="reservation-image">
+                    <div class="image-overlay">
+                        <p>THE URBAN PLATE</p>
+                        <h3>A Perfect Place<br>For Every Occasion</h3>
+                        <span>Good food. Great company. Beautiful moments.</span>
+                    </div>
+                </div>
+
+                <div class="reservation-form-container">
+
+                    <div class="form-heading">
+                        <p>BOOK YOUR EXPERIENCE</p>
+                        <h3>Book Your Table</h3>
+                        <span>We look forward to serving you.</span>
+                    </div>
+
+                    <!-- Success Screen -->
+                    <div id="booking-message" class="booking-message" aria-live="polite">
+                        <div class="success-icon">✓</div>
+                        <h3>Reservation Request Received!</h3>
+                        <p id="confirmation-text"></p>
+                    </div>
+
+                    <!-- Reservation Form -->
+                    <form class="reservation-form" id="reservation-form">
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your name"
+                                   minlength="2" maxlength="60" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Your email"
+                                   maxlength="100" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="10-digit mobile number"
+                                   inputmode="numeric" maxlength="10" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Reservation Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Reservation Time</label>
+                            <select id="time" required>
+                                <option value="">Select time</option>
+                                <option>12:00 PM</option>
+                                <option>12:30 PM</option>
+                                <option>01:00 PM</option>
+                                <option>01:30 PM</option>
+                                <option>02:00 PM</option>
+                                <option>06:00 PM</option>
+                                <option>06:30 PM</option>
+                                <option>07:00 PM</option>
+                                <option>07:30 PM</option>
+                                <option>08:00 PM</option>
+                                <option>08:30 PM</option>
+                                <option>09:00 PM</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" required>
+                                <option value="">Select guests</option>
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                                <option>5 Guests</option>
+                                <option>6 Guests</option>
+                                <option>7 Guests</option>
+                                <option>8 Guests</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="message">Special Request (Optional)</label>
+                            <textarea id="message" rows="3"
+                                      maxlength="300"
+                                      placeholder="Any special request?"></textarea>
+                        </div>
+
+                        <button type="submit" class="reservation-button">
+                            Reserve Now <span>→</span>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="section-heading">
+                <p class="section-label">GET IN TOUCH</p>
+                <h2>We'd Love to Hear From You</h2>
+                <p>Have a question or planning a visit? Get in touch with us.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-card">
+                    <div class="contact-icon">✉</div>
+                    <h3>Reservations</h3>
+                    <p>Planning a visit? Use our reservation form to send a request.</p>
+                    <a href="#reservation">Book a Table →</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">⌖</div>
+                    <h3>Our Experience</h3>
+                    <p>Discover our menu, explore our gallery and enjoy the experience.</p>
+                    <a href="#gallery">Explore Gallery →</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">♡</div>
+                    <h3>Stay Connected</h3>
+                    <p>Follow our latest updates and discover what's happening.</p>
+                    <a href="#home">Explore Website →</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightbox-close"
+                aria-label="Close image">×</button>
+        <img src="" alt="Gallery enlarged image" id="lightbox-image">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">The Urban Plate<span>.</span></a>
+        <p>Good food brings people together.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-divider"></div>
+        <p class="copyright">© <span id="current-year">2026</span> The Urban Plate. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
